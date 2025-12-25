@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #2a641c;
+}
+
+
+
+.logo 
+{
+margin-bottom: 30px;
+ display: flex;
+ font-size: 60px;
+ align-items: center;
+ justify-content: center;
+ color: rgb(198, 198, 36);
+}
+
+.contayner1 nav ul
+{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+
+}
+.contayner1 nav ul a
+{
+text-decoration: none;
+color: white;
+background: #1a3d12;
+padding: 15px;
+border-radius: 4px;
+display: block;
+width: 130px;
+text-align: center;
+}
+.contayner2
+{
+text-align: center;
+}
+.hero 
+{
+    background: #1a3d12;
+    padding: 60px;
+    border-radius: 10px;
+}
+.hero h1
+{
+color: yellow;
+margin-bottom: 40px;
+margin-top: 0px;
+}
+.hero p
+{
+margin: auto;
+padding: 5px;
+color: white;
+width: 750px;
+font-size: 20px;
+}
+.knopka
+{
+   color: white;
+   display: inline-block;
+   margin-top: 40px;
+   background: #ff6600 ;
+   padding: 15px;
+   text-decoration: none;
+   font-size: 20px;
+   border-radius: 5px;
+   border-bottom: #cc5200 solid;
+}
+.contayner3
+{
+    background: #1a1a1a;
+    border-radius: 10px;
+    padding: 50px 0;
+    border-top:#2a641c solid;
+}
+
+.contayner3 h2
+{
+margin-top: 10px;
+text-align: center;
+color: #4caf50;
+}
+
+.osob-box
+{
+margin-top: 30px;
+background: #2a2a2a;
+width: 230px;
+padding: 20px;
+border-radius: 9px;
+border:3px   #3a3a3a solid ;
+}
+.osob-icon
+{
+    text-align: center;
+    font-size: 50px;
+}
+.pod-contayner3
+{
+    display: flex;
+    gap: 45px   ;
+    justify-content: center;
+}
+.pod-contayner3 p 
+{
+    color:white;
+}
+.pod-contayner3 h3
+{
+    color: yellow;
+    text-align: center;
+}
+ 
+
+
+.contayner4 
+{
+    background: #0c1c0a;
+    border-radius: 10px;
+    padding: 60px 0;
+    border-top:#2a641c solid;
+}
+
+.blocks h2
+{
+    margin-top: 10px;
+    text-align: center;
+    color: #4caf50;
+}
+.pod-kvadrat
+{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.kvadrat
+{
+    margin-top: 30px;
+    background: #2a2a2a;
+    border: 3px #3a3a3a solid;
+    height: 230px;
+    width: 180px;;
+    padding: 15px;
+    border-radius: 9px;
+}
+.kvadrat h4
+{
+    color:  #4caf50;
+    text-align: center;
+    font-size: 24px;
+
+}
+.kvadrat p
+{
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
+.kvadrat-logo
+{
+    text-align: center;
+    font-size: 40px;
+}
+.contayner5
+{
+    background: #1a3d12;
+    border-radius: 10px;
+    border-top:#2a641c solid;
+    height: 250px;
+}
+.footer-logo h1
+{
+text-decoration: none;
+text-align: center;
+font-size: 40px;
+margin-top: 40px;
+background-image: linear-gradient(90deg, #6f00ff, #000000, #6f00ff);
+background-size: 200% 200%;
+background-clip: text;
+color: transparent;
+animation: gradient-animation 3s ease infinite;
+}
+@keyframes gradient-animation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.footer-link ul
+{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-top: 50px;
+
+}
+.footer-link ul a
+{
+
+    text-decoration: none;
+    color: white;
+    background: #1a3d12;
+    padding: 15px;
+    border-radius: 4px;
+    width: 130px;
+    text-align: center;
+}
+.dno
+{
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 700px;
+    margin: auto;
+    border-top: #4caf50 solid;
+
+}
+
+.dno p
+{
+    width: 700px;
+    margin: auto;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+.game h2
+{
+    text-align: center; 
+    color: #4caf50; 
+}
+.game
+{
+    background: #1a1a1a;
+    border-radius: 10px;
+    padding: 1px;
+    border-top:#2a641c solid;
+    height: 600px;
+}
+.pod-game
+{
+    display: flex;
+    justify-content: center;
+    gap: 46px;
+}
+.game-box
+{
+    margin-top: 30px;
+    background: #2a2a2a;
+    border: 3px #3a3a3a solid;
+    height: 340px;
+    width: 300px;;
+    padding: 15px;
+    border-radius: 9px;
+}
+.game-box h4
+{
+    text-align: center;
+    color: yellow;
+    font-size: 25px;
+}
+.game-box p
+{
+    color: white;
+    margin: auto;
+}
+.game-logo
+{
+    font-size: 50px;
+    text-align: center;
+
+}
+
+
+.contayner6
+{
+    background:#0c1c0a;
+    border-radius: 10px;
+    padding: 10px;
+    border-top: #2a641c solid;
+}
+.contayner6 h2 
+{
+text-align: center;
+color:#4caf50;
+font-size: 30px;
+
+}
+.modi 
+{
+    height: 600px;
+    background: #193a15;
+    border-radius: 10px;
+    padding: 10px;
+}
+.modi h4
+{
+color: yellow;
+font-size: 33px;
+margin-left: 260px;
+margin-top: 100px;
+}
+.modi h5
+{
+color: yellow;
+font-size: 33px;
+margin-left: 1150px;
+margin-top: -80px;
+
+}
+.pod-mod img
+{
+    margin-left: 50px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.pod-mod
+{
+    margin-left: 50px;
+    display: flex;
+    gap: 20px   
+}
+.pod-mod p
+{
+    color: white;
+    width: 600px;
+    margin-top: 80px;
+
+}
+.modi1
+{
+    background: #193a15;
+    height: 600px;
+    border-radius: 10px;
+    padding: 10px;
+    border-top:#0c1c0a solid;
+}
+.modi1 h4 
+{
+    margin-left: 250px;
+    font-size: 33px;
+    color: yellow;
+}
+.modi1 h5
+{
+color: yellow;
+font-size: 33px;
+margin-left: 1200px;
+margin-top: -80px;
+}
+
+
+
+
+
+
+
+
+</style>
+</head>
+<body>
+    <div class ="vsyo">
+
+        <div class ="logo">MINECRAFT</div> 
+        
+    <div class = "contayner1">
+        <nav>
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#osob">Особенности</a></li>
+                <li><a href="#blocks">Блоки</a></li>   
+                <li><a href="#game">Режимы</a></li> 
+                <li><a href="#modi-modi">Моды</a></li>    
+                <li><a href="https://ru.wikipedia.org/wiki/Minecraft">О игре</a></li>
+            </ul>    
+        </nav>
+    </div>  
+
+    
+
+    <section id="home" class = "hero">
+        <div class ="contayner2">
+        <h1>МИР БЕЗ ГРАНИЦ</h1>
+        <p>Исследуйте бесконечнеые миры, стройте от простых домой до грандиозных замков. 
+            Сражайтесь с монстрами, добывайте ресурсы и творите что угодно в самой популярной песочнице всех времен!</p>
+        <a href="https://yandex.ru/games/tag/mainkraft_153" class="knopka">НАЧАТЬ ПРИКЛЮЧЕНИЕ</a> 
+        </div>
+    </section>
+
+
+    <section id="osob" class = "osob">
+        <div class ="contayner3">
+            <h2>ОСОБЕННОСТИ ИГРЫ</h2>
+            <div class = "pod-contayner3">   
+            <div class ="osob-box">
+                <div class="osob-icon">🧱</div>
+                <h3>ТВОРИТЕ</h3>
+                <p>Стройте что угодно из кубических блков. 
+                    От уютного домика до целого города с механизмами и красной пылью</p>
+            </div>
+
+            <div class ="osob-box">
+                <div class="osob-icon">⚔️</div>
+                <h3>СРАЖАЙТЕСЬ</h3>
+                <p>Сражайтесь с криперами, зомби, скелетами и другими враждебными мобами. 
+                    Исследуйте подземелья и крепости.</p>
+            </div>
+
+            <div class="osob-box">
+                <div class="osob-icon">🌍</div>
+                <h3>ИССЛЕДУЙТЕ</h3>
+                <p>Отправляйтесь в бесконечные приключения по генерируемым мирам с разными биомами, деревнями и храмами.</p>
+            </div>
+            </div>
+            </div>
+        </section>
+    <section id ="blocks" class = "blocks">
+    <div class = "contayner4">
+    <h2>ПОПУЛЯРНЫЕ БЛОКИ</h2>
+    <div class = "pod-kvadrat">
+        <div class ="kvadrat">
+        <div class ="kvadrat-logo">🪓</div>
+        <h4>Дерево</h4>
+        <p>Основной ресурс для строительства и крафта</p>
+        </div>
+
+        <div class = "kvadrat">
+        <div class ="kvadrat-logo">⛏️</div>
+        <h4>Камень</h4>
+        <p>Прочный материал для построек и инструментов</p>
+        </div>
+
+        <div class = "kvadrat">
+        <div class ="kvadrat-logo">💎</div>
+        <h4>Алмаз</h4>
+        <p>Редкий и ценный материал для лучших инструментов</p>
+        </div>
+
+        <div class = "kvadrat">
+        <div class ="kvadrat-logo">🔥</div>
+        <h4>Обсидиан</h4>
+        <p>Сверпочный блок для порталов в Нижний мир</p>
+        </div>
+
+        <div class = "kvadrat">
+        <div class ="kvadrat-logo">💥</div>
+        <h4>ТНТ</h4>
+        <p>Динамит используемый для ВЗРЫВАЙ ВСЁ ЧТО ХОЧЕШЬ!</p>
+        </div>
+
+        <div class = "kvadrat">
+        <div class ="kvadrat-logo">💧</div>
+        <h4>Вода</h4>
+        <p>Источник жизни и важный механический элемент</p>
+        </div>
+    </div>
+    </div> 
+    </section>
+
+    <section id ="game" class ="game">
+        <h2>ПОПУЛЯРНЫЕ РЕЖИМЫ</h2>
+    <div class ="pod-game">
+        <div class ="game-box">
+        <div class ="game-logo">🛏️</div>
+        <h4>Bed wars</h4>
+        <p>BedWars - это командная PVP-игра, в которой вы будете сражаться со своими противниками на островах в небе. 
+            Охраняя свою кровать, вы уничтожите кровати врагов, предотвратите воскрешение врагов и победите все команды, чтобы одержать окончательную победу!</p>
+            
+        </div>
+
+        <div class ="game-box">
+        <div class ="game-logo">👁‍🗨</div>
+        <h4>Sky wars</h4>
+        <p>SkyWars - — это популярный PvP мини-режим, где игроки появляются на отдельных парящих островах, собирают ресурсы из сундуков (оружие, броню, зелья) и сражаются друг с другом, 
+            строя мосты к центральному, более богатому ресурсами острову, чтобы стать единственным выжившим</p>
+        </div>
+
+        <div class ="game-box">
+        <div class ="game-logo">🗡️</div>
+        <h4>PvP</h4>
+        <p> это режим сражений «игрок против игрока», где участники сражаются друг с другом на специальных аренах или в открытом мире, 
+            используя навыки, тактику, зачарованное снаряжение (мечи, луки, броня) для победы в дуэлях 1v1 или командных битвах</p>
+            
+        </div>
+        
+        <div class ="game-box">
+        <div class ="game-logo">🗺️</div>
+        <h4>Anarchy</h4>
+        <p>Гриферские сервера - это выживание, где разрешено разрушать чужие постройки, воровать ресурсы и использовать хаос как основу геймплея</p>   
+        </div>
+        
+
+    </div>
+    </div>
+</section>
+
+
+
+<section id="modi-modi" class="contayner6">
+            <h2>МОДЫ</h2>
+            <div class ="modi">
+            <h4>Divine RPG</h4>
+            <h5>TWILIGHT FOREST</h5>
+            <div class = "pod-mod"> 
+            <div class ="foto-modi"><img src = "./divine prg.jpg"></div>                   
+            <p>Divine RPG — это масштабная модификация для Minecraft, которая кардинально расширяет игру, 
+            добавляя множество новых измерений, мобов, боссов, блоков, инструментов, оружия и брони, 
+            превращая выживание в эпическое фэнтезийное приключение с десятками часов контента и 
+            сложными испытаниями  в новых мирах, таких как Эдем, Поднебесье, Мёртвум и другие. </p>
+            <div class ="foto-modi"><img src = "./twilight forest.jpg"></div>
+            <p>Мод Twilight Forest (Сумеречный Лес) для Minecraft добавляет новое измерение — огромный, 
+            постоянно темный и загадочный мир, полный густых лесов, новых биомов 
+            (Ледяной Пик, Грибной Лес, Тёмный Лес) и подземных структур, 
+            где игрока ждут новые мобы (гоблины, йети, призраки, Лич) и боссы,
+            а также ценные сокровища, ресурсы (Сталелист) и магические предметы, 
+            создавая масштабное приключение и прогрессию, отличную от обычного мира.</p>
+            </div>
+            </div>
+            <div class = "modi1">
+            <h4>Ice and Fire</h4>
+            <h5>Galacticraft</h5>
+            <div class = "pod-mod"> 
+            <div class ="foto-modi"><img src = "./ice and fire.png"></div>                   
+            <p>Divine RPG — это масштабная модификация для Minecraft, которая кардинально расширяет игру, 
+            добавляя множество новых измерений, мобов, боссов, блоков, инструментов, оружия и брони, 
+            превращая выживание в эпическое фэнтезийное приключение с десятками часов контента и 
+            сложными испытаниями  в новых мирах, таких как Эдем, Поднебесье, Мёртвум и другие. </p>
+            <div class ="foto-modi"><img src = "./galacticraft.jpg"></div>
+            <p>Мод Twilight Forest (Сумеречный Лес) для Minecraft добавляет новое измерение — огромный, 
+            постоянно темный и загадочный мир, полный густых лесов, новых биомов 
+            (Ледяной Пик, Грибной Лес, Тёмный Лес) и подземных структур, 
+            где игрока ждут новые мобы (гоблины, йети, призраки, Лич) и боссы,
+            а также ценные сокровища, ресурсы (Сталелист) и магические предметы, 
+            создавая масштабное приключение и прогрессию, отличную от обычного мира.</p>
+            </div>   
+            </div>
+            </div>
+            
+</section>
+    <footer>
+        <div class="contayner5">
+            <div class ="footer-logo"><a href="https://nalchik.ithub.ru/"><h1>IThub-Server</h1></a></div>
+            <div class ="footer-link">
+                <ul>
+                    <li><a href = "https://www.minecraft.net/ru-ru/download">Скачать игру</a></li>
+                    <li><a href = "https://www.minecraft.net/ru-ru/articles">Сообщество</a></li>
+                    <li><a href = "https://ru-minecraft.ru/mody-minecraft/">Моды</a></li>
+                    <li><a href = "https://help.minecraft.net/hc/en-us">Поддержка</a></li>
+                </ul>
+            </div>
+            <div class="dno">
+            <p>© 2025 IThub. Все права защищены. 
+            Все торговые марки являются собственностью их соответствующих владельцев.
+            </p>
+           </div>   
+
+        </div>
+
+  
+
+
+
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        })
+        const button = document.querySelector('.button');
+        button.addEventListener('mouseover', function() {
+            this.style.transform = 'translateY(-3px)';
+        });
+        
+        button.addEventListener('mouseout', function() {
+            this.style.transform = 'translateY(0)';
+        });
+    </script>
+    </div>
+</body>
+</html>
